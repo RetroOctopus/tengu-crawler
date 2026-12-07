@@ -62,6 +62,10 @@ RESET, release BOOT, and try again.
    [github.com/Maka8295/Badge2026](https://github.com/Maka8295/Badge2026)
    (a full image: it resets your settings).
 
+`tengu_crawler_firmware_full.bin` is the whole flash image, only for a badge
+that was erased or is running other firmware. It resets the badge's settings and
+is written at `0x0` instead. Most people want the update.
+
 ## Getting started
 
 The first time, the game asks you to pick your buttons (it remembers them).
@@ -122,7 +126,11 @@ until that floor's boss falls.
 
 Each of the first three leaves something behind that makes you stronger.
 
-## Lives and saving
+## Hearts and lives
+
+You start with 3 hearts. Every boss you beat adds half a heart to your bar, the
+Raven's skull adds a whole one, and the bar tops out at 6. Potions heal; if your
+bag is already full of them, touching another gives half a heart instead.
 
 You start with a spare life and earn another for every boss. Lose a life and
 you go back to the start of the floor; lose the last one and the dungeon
@@ -135,6 +143,24 @@ later. It saves your buttons, the top 5 scores and your adventure:
 - **Main-menu version:** inside the badge, where Files never shows it, so it
   survives a reboot or a new SD card. It's a separate save from `TKNIGHT.SAV`,
   so it starts fresh.
+
+## After the ending: NG+
+
+Beat the game and you can keep going: **New Game+** sends you back to the first
+floor with your score, relics, items and lives, and every blow you take lands one
+heart harder than before. Each loop adds another heart. Or end the adventure and
+put your score on the board.
+
+## Achievements
+
+Six to earn, kept on the badge for good (see ACHIEVEMENTS on the title screen):
+beat the Lich, Luna's ending, the true ending, find all 13 items (over any number
+of runs), win without using an item, and win without losing a life.
+
+## Source
+
+The source, build scripts and firmware changes are at
+[github.com/RetroOctopus/tengu-knight](https://github.com/RetroOctopus/tengu-knight).
 
 ## Related
 
