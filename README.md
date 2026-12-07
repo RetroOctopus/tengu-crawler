@@ -62,10 +62,6 @@ RESET, release BOOT, and try again.
    [github.com/Maka8295/Badge2026](https://github.com/Maka8295/Badge2026)
    (a full image: it resets your settings).
 
-`tengu_crawler_firmware_full.bin` is the whole flash image, only for a badge
-that was erased or is running other firmware. It resets the badge's settings and
-is written at `0x0` instead. Most people want the update.
-
 ## Getting started
 
 The first time, the game asks you to pick your buttons (it remembers them).
@@ -139,11 +135,6 @@ later. It saves your buttons, the top 5 scores and your adventure:
 - **Main-menu version:** inside the badge, where Files never shows it, so it
   survives a reboot or a new SD card. It's a separate save from `TKNIGHT.SAV`,
   so it starts fresh.
-
-## Source
-
-The source, build scripts and firmware changes are at
-[github.com/RetroOctopus/tengu-knight](https://github.com/RetroOctopus/tengu-knight).
 
 ## Related
 
