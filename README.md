@@ -62,10 +62,6 @@ RESET, release BOOT, and try again.
    [github.com/Maka8295/Badge2026](https://github.com/Maka8295/Badge2026)
    (a full image: it resets your settings).
 
-`tengu_crawler_firmware_full.bin` is the whole flash image, only for a badge
-that was erased or is running other firmware. It resets the badge's settings and
-is written at `0x0` instead. Most people want the update.
-
 ## Getting started
 
 The first time, the game asks you to pick your buttons (it remembers them).
@@ -156,11 +152,6 @@ put your score on the board.
 Six to earn, kept on the badge for good (see ACHIEVEMENTS on the title screen):
 beat the Lich, Luna's ending, the true ending, find all 13 items (over any number
 of runs), win without using an item, and win without losing a life.
-
-## Source
-
-The source, build scripts and firmware changes are at
-[github.com/RetroOctopus/tengu-knight](https://github.com/RetroOctopus/tengu-knight).
 
 ## Related
 
