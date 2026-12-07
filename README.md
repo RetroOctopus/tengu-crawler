@@ -7,60 +7,16 @@ and The Lich waiting at the very end.
 
 ## Two ways to play it on the badge
 
-| File | How you get it | Saves to |
-|---|---|---|
-| `tengu_crawler.elf` | Run it from the SD card. Nothing on the badge changes. | the SD card |
-| `tengu_crawler_firmware_update.bin` | Flash it once; **Tengu Crawler** then sits at the bottom of the badge's main menu. No SD card needed. | inside the badge |
+**From the SD card:** copy `tengu_crawler.elf` to the root of the SD card, then
+on the badge go to Files -> `tengu_crawler.elf` -> A. That's it. It saves to the
+SD card.
 
-### SD card (`tengu_crawler.elf`)
+**On the badge's main menu:** Tengu Crawler and Tengu Invaders are built into
+the Tengu Badge Games firmware, under **Games**. No SD card needed, and it saves
+inside the badge. Get it, with the flashing steps (backup first), here:
+[github.com/RetroOctopus/tengu-badge-games](https://github.com/RetroOctopus/tengu-badge-games)
 
-Copy `tengu_crawler.elf` to the root of the SD card, then on the badge go to
-Files -> `tengu_crawler.elf` -> A. That's it.
-
-### On the main menu (`tengu_crawler_firmware_update.bin`)
-
-This is the official TenguCon 3.0 badge firmware with Tengu Crawler added at the
-bottom of the main menu. Everything else is unchanged: chat, IR blaster, nametag,
-badge swap, LEDs, Phrack, Matrix, Files, Wi-Fi, sponsors and the scavenger hunt.
-The update replaces only the firmware, so your nametag, chat settings, saved IR
-codes and hunt progress stay as they are.
-
-Tested on one badge (mine) so far. Flashing is at your own risk; step 1 is a
-backup so you can always go back.
-
-You need esptool (`pip install esptool`) and a USB-C cable. Find the badge's port:
-`COM3` or similar on Windows (Device Manager, Ports), `/dev/ttyACM0` on Linux,
-`/dev/cu.usbmodem...` on macOS. Keep the badge switched on and **don't press its
-buttons while esptool is working**. If the badge isn't found: hold BOOT, tap
-RESET, release BOOT, and try again.
-
-1. **Back up your badge** (the whole 16 MB flash, a few minutes):
-
-   ```
-   esptool --chip esp32s3 -p PORT read-flash 0 ALL my-badge-backup.bin
-   ```
-
-   If it stops with "Packet content transfer stopped", add `--no-stub` after
-   `-p PORT` (slower, but reliable).
-
-2. **Flash the update:**
-
-   ```
-   esptool --chip esp32s3 -p PORT write-flash 0x10000 tengu_crawler_firmware_update.bin
-   ```
-
-   esptool checks what it wrote ("Hash of data verified"). Tap RESET, and
-   Tengu Crawler is at the bottom of the main menu.
-
-3. **To undo,** write your backup back:
-
-   ```
-   esptool --chip esp32s3 -p PORT write-flash 0x0 my-badge-backup.bin
-   ```
-
-   or flash the official `release/badge2026.bin` from
-   [github.com/Maka8295/Badge2026](https://github.com/Maka8295/Badge2026)
-   (a full image: it resets your settings).
+**In your browser:** [tengucrawler.retrooctopus.com](https://tengucrawler.retrooctopus.com/), no badge needed.
 
 ## Getting started
 
@@ -136,7 +92,7 @@ later. It saves your buttons, the top 5 scores and your adventure:
 - **SD card version:** in `TKNIGHT.SAV` on the SD card (the name it had when the
   game was Tengu Knight). It runs on the official firmware build 69d9791; on other
   firmware it still runs but doesn't save.
-- **Main-menu version:** inside the badge, where Files never shows it, so it
+- **Main-menu version (Tengu Badge Games):** inside the badge, where Files never shows it, so it
   survives a reboot or a new SD card. It's a separate save from `TKNIGHT.SAV`,
   so it starts fresh.
 
@@ -155,6 +111,8 @@ of runs), win without using an item, and win without losing a life.
 
 ## Related
 
+- [Tengu Badge Games](https://github.com/RetroOctopus/tengu-badge-games): the
+  badge firmware with this game and Tengu Invaders on a Games menu.
 - [Tengu Invaders](https://github.com/RetroOctopus/tengu-invaders), a
   Space-Invaders-style game for the same badge.
 
@@ -163,9 +121,3 @@ of runs), win without using an item, and win without losing a life.
 Game, code and pixel art by RetroOctopus ("Will"):
 [RetroOctopus.com](https://retrooctopus.com), [github.com/RetroOctopus](https://github.com/RetroOctopus).
 The game is MIT licensed. Original code and pixel art; no assets from other games.
-
-The firmware is based on the official TenguCon 3.0 badge firmware, build 69d9791
-([github.com/Maka8295/Badge2026](https://github.com/Maka8295/Badge2026)): hardware
-by Jonathan Black; firmware by djnn, Claude and Jonathan. Licensed
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the modified firmware is
-shared under the same license.
