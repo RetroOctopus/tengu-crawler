@@ -24,6 +24,9 @@ The first time, the game asks you to pick your buttons (it remembers them).
 From there it's walk, jump, swing, block with the sword, smash with its hilt,
 and use whatever you find.
 
+A new adventure begins in the cell where you woke. On the way out, small
+notes show you how to jump, block and break free of a web.
+
 ## The dungeon
 
 Each floor is a string of rooms behind four doors: red, green, yellow and
@@ -33,6 +36,10 @@ you're in the dark, with no way out but back. Pay attention in the dark rooms:
 the dungeon has its own ways of hinting which door you should have taken. And
 not every wrong door is a waste of time.
 
+A head hangs over the middle pillar of every room along a floor's path: on
+the first floor a skull, then a spider, then a red-eyed skull. When a wrong
+door sends you back, it tells you where you are.
+
 Find the last right door and a boss waits behind it. Beat it, and the stairs
 lead down. On the last floor, the final door holds a gauntlet of fifty foes
 before The Lich himself.
@@ -41,6 +48,8 @@ before The Lich himself.
 
 Something else in the dungeon can talk. Watch the wrong rooms, the ceilings
 and the doors. What you choose may lead somewhere the Lich never mentions.
+Whatever it tells you is remembered for the rest of that adventure, even if
+you fall.
 
 ## Luna
 
