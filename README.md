@@ -25,7 +25,7 @@ From there it's walk, jump, swing, block with the sword, smash with its hilt,
 and use whatever you find.
 
 A new adventure begins in the cell where you woke. On the way out, small
-notes show you how to jump, block and break free of a web.
+notes show you how to jump, block, break free of a web and go through a door.
 
 ## The dungeon
 
