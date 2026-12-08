@@ -2,7 +2,7 @@
 
 A side-view dungeon crawl for the TenguCon 3.0 badge (ESP32-S3). You wake
 somewhere deep underground, a tengu in samurai armour with a sword.
-Four floors of coloured doors lie below you, a boss at the bottom of each,
+Six floors of coloured doors lie below you, a boss at the bottom of each,
 and The Lich waiting at the very end.
 
 ## Two ways to play it on the badge
@@ -56,7 +56,7 @@ you fall.
 Before each boss, a girl named Luna waits to trade. She takes your points for
 potions, knives, fire flasks, crosses and health, with a fresh stock each
 time. She also has a few things you won't find anywhere else: an amulet on the
-first floor and a tengu's feather fan, the hauchiwa, on the second. Be kind to
+first floor and a tengu's feather fan, the hauchiwa, from the second on. Be kind to
 her, and she may have one more thing to offer at the end.
 
 ## Floor perks
@@ -65,7 +65,8 @@ As each floor begins, fate shows you three perks and spins a roulette between
 them. Some help (a longer sword, faster swings, knives that pierce, health
 from every few hits) and some make the floor harder (enemies that hit harder,
 drops that burst into fire, no items at all). Whatever it lands on lasts
-until that floor's boss falls.
+until that floor's boss falls. Once per game you can turn down what it lands
+on: three new perks, and the wheel spins again.
 
 ## Bosses
 
@@ -76,6 +77,12 @@ until that floor's boss falls.
   pincers. It rears back before it strikes, rushes along the floor, leaps and
   pounds out fire, and breathes a stream of flame that follows you. As he
   weakens, smaller copies of him split off his body to fight beside him.
+- **The Goblin Champion:** a goblin as big as you, with a greatsword longer
+  than yours, fought in an arena packed with goblins who won't stay in their
+  seats. Rolls, X-slashes and a sliding thrust, and he learns your tricks.
+- **The Wizard:** a black robe and a long staff. Soul bullets, a beam you'll
+  want two jumps for, a hex that binds you to the floor, and he doesn't care
+  for things thrown at him.
 - **The Blood Raven:** a crow-tengu warrior with a bird's skull for a face
   and a naginata. Thrusts and slicing combos, a guard that turns your blade,
   crow wings that carry her out of reach or up into a falling slam, birds
@@ -85,7 +92,7 @@ until that floor's boss falls.
   raised to fight for him, and a staff slam whose aftershocks follow. When
   he's hurt, he climbs to the ceiling and sends his servants down.
 
-Each of the first three leaves something behind that makes you stronger.
+Most of them leave something behind that makes you stronger.
 
 ## Hearts and lives
 
