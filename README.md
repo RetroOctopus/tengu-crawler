@@ -2,8 +2,8 @@
 
 A side-view dungeon crawl for the TenguCon 3.0 badge (ESP32-S3). You wake
 somewhere deep underground, a tengu in samurai armour with a sword.
-Six floors of coloured doors lie below you, a boss at the bottom of each,
-and The Lich waiting at the very end.
+Nine floors of coloured doors lie below you, a boss at the bottom of each,
+and The Dark Mage waiting at the very end.
 
 ## Two ways to play it on the badge
 
@@ -22,7 +22,8 @@ inside the badge. Get it, with the flashing steps (backup first), here:
 
 The first time, the game asks you to pick your buttons (it remembers them).
 From there it's walk, jump, swing, block with the sword, smash with its hilt,
-and use whatever you find.
+and use whatever you find. Smash a foe with the hilt a few times in a row and
+it's stunned.
 
 A new adventure begins in the cell where you woke. On the way out, small
 notes show you how to jump, block, break free of a web and go through a door.
@@ -41,8 +42,8 @@ the first floor a skull, then a spider, then a red-eyed skull. When a wrong
 door sends you back, it tells you where you are.
 
 Find the last right door and a boss waits behind it. Beat it, and the stairs
-lead down. On the last floor, the final door holds a gauntlet of fifty foes
-before The Lich himself.
+lead down. On the eighth floor, the final door holds a gauntlet of fifty foes
+before The Lich himself, and below him waits the last floor.
 
 ## You're not alone down here
 
@@ -56,17 +57,30 @@ you fall.
 Before each boss, a girl named Luna waits to trade. She takes your points for
 potions, knives, fire flasks, crosses and health, with a fresh stock each
 time. She also has a few things you won't find anywhere else: an amulet on the
-first floor and a tengu's feather fan, the hauchiwa, from the second on. Be kind to
-her, and she may have one more thing to offer at the end.
+first floor, and a third relic slot for those who save up. Be kind to her, and
+she may have one more thing to offer at the end.
+
+## Relics and emblems
+
+Most bosses leave a relic behind. You wear relics in two slots (Luna sells a
+third), and you can swap them in the pause menu's **EQUIPMENT** whenever the
+room is clear. Hover over one to read what it does.
+
+Emblems are smaller charms, twelve kinds, worn in four emblem slots of their
+own: a longer reach, faster swings, quicker feet, a bigger item bag, thorns,
+critical hits, a guard that sometimes takes the blow for you, and more. Some
+stack. You earn them by beating the Knight Champion, by beating a floor that
+fate made harder, and now and then from the other bosses.
 
 ## Floor perks
 
 As each floor begins, fate shows you three perks and spins a roulette between
 them. Some help (a longer sword, faster swings, knives that pierce, health
 from every few hits) and some make the floor harder (enemies that hit harder,
-drops that burst into fire, no items at all). Whatever it lands on lasts
-until that floor's boss falls. Once per game you can turn down what it lands
-on: three new perks, and the wheel spins again.
+drops that burst into fire, no items at all, no potions). Whatever it lands on
+lasts until that floor's boss falls, and the hard ones pay you in emblems when
+it does. Once per game you can turn down what it lands on: three new perks,
+and the wheel spins again.
 
 ## Bosses
 
@@ -83,27 +97,36 @@ on: three new perks, and the wheel spins again.
 - **The Wizard:** a black robe and a long staff. Soul bullets, a beam you'll
   want two jumps for, a hex that binds you to the floor, and he doesn't care
   for things thrown at him.
+- **The Giant Spider:** a leg-charge jab, poison that pools on the floor, webs
+  aimed where you're going, and a shadow that follows you from the dark above
+  before it drops.
 - **The Blood Raven:** a crow-tengu warrior with a bird's skull for a face
   and a naginata. Thrusts and slicing combos, a guard that turns your blade,
   crow wings that carry her out of reach or up into a falling slam, birds
   from her stitched belly, poison smoke from her beak, and from high above,
   beams and blood daggers rain down.
+- **The Four-Headed Dragon:** poison, fire, magic and lightning, one head for
+  each. Breaths, claws, bites and a wing-hop on the ground; from the air, four
+  beams at once.
 - **The Lich:** fireballs, green circles that burst under your feet, the dead
   raised to fight for him, and a staff slam whose aftershocks follow. When
   he's hurt, he climbs to the ceiling and sends his servants down.
+- **The Dark Mage:** the last of them. Three kinds of bullet, spots that bind
+  you, a beam that hunts you from above, and he doesn't always come back as
+  one.
 
-Most of them leave something behind that makes you stronger.
+Every boss you beat heals you to full.
 
 ## Hearts and lives
 
-You start with 3 hearts. Every boss you beat adds half a heart to your bar, the
-Raven's skull adds a whole one, and the bar tops out at 6. Potions heal; if your
-bag is already full of them, touching another gives half a heart instead.
+You start with 3 hearts. Every boss you beat adds half a heart to your bar, up
+to 5, and one relic adds a whole heart more. Potions heal; if your bag is
+already full of them, touching another gives half a heart instead.
 
-You start with a spare life and earn another for every boss. Lose a life and
-you go back to the start of the floor; lose the last one and the dungeon
-keeps you. The game saves as each floor begins, so you can stop and continue
-later. It saves your buttons, the top 5 scores and your adventure:
+You start with a spare life and earn another from every second boss. Lose a
+life and you go back to the start of the floor; lose the last one and the
+dungeon keeps you. The game saves as each floor begins, so you can stop and
+continue later. It saves your buttons, the top 5 scores and your adventure:
 
 - **SD card version:** in `TKNIGHT.SAV` on the SD card (the name it had when the
   game was Tengu Knight). It runs on the official firmware build 69d9791; on other
@@ -115,15 +138,16 @@ later. It saves your buttons, the top 5 scores and your adventure:
 ## After the ending: NG+
 
 Beat the game and you can keep going: **New Game+** sends you back to the first
-floor with your score, relics, items and lives, and every blow you take lands one
-heart harder than before. Each loop adds another heart. Or end the adventure and
-put your score on the board.
+floor with your score, relics, emblems, items and lives, and one more relic
+slot. The bosses swap floors, they have more health, and every blow you take
+lands one heart harder than before. Each loop adds another heart. Or end the
+adventure and put your score on the board.
 
 ## Achievements
 
 Six to earn, kept on the badge for good (see ACHIEVEMENTS on the title screen):
-beat the Lich, Luna's ending, the true ending, find all 13 items (over any number
-of runs), win without using an item, and win without losing a life.
+beat the Dark Mage, Luna's ending, the true ending, find all 14 items (over any
+number of runs), win without using an item, and win without losing a life.
 
 ## Related
 
