@@ -17,6 +17,10 @@ inside the badge. Get it, with the flashing steps (backup first), here:
 [github.com/RetroOctopus/tengu-badge-games](https://github.com/RetroOctopus/tengu-badge-games)
 
 **In your browser:** [tengucrawler.retrooctopus.com](https://tengucrawler.retrooctopus.com/), no badge needed.
+The browser version also has boss music: a song for the Knight and Goblin Champions,
+one each for the Giant Spider, the Lich and the Dark Mage. It loops for as long as
+the fight lasts, and the MUSIC button under the screen turns it off. The badge has
+no music.
 
 ## Getting started
 
@@ -158,6 +162,6 @@ number of runs), win without using an item, and win without losing a life.
 
 ## Credits and license
 
-Game, code and pixel art by RetroOctopus ("Will"):
+Game, code, pixel art and music by RetroOctopus ("Will"):
 [RetroOctopus.com](https://retrooctopus.com), [github.com/RetroOctopus](https://github.com/RetroOctopus).
 The game is MIT licensed. Original code and pixel art; no assets from other games.
