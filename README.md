@@ -168,3 +168,8 @@ number of runs), win without using an item, and win without losing a life.
 Game, code, pixel art and music by RetroOctopus ("Will"):
 [RetroOctopus.com](https://retrooctopus.com), [github.com/RetroOctopus](https://github.com/RetroOctopus).
 The game is MIT licensed. Original code and pixel art; no assets from other games.
+
+Made for the TenguCon 3.0 badge and its official firmware
+([github.com/Maka8295/Badge2026](https://github.com/Maka8295/Badge2026)):
+hardware by Jonathan Black; firmware by djnn, Claude and Jonathan, licensed
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
