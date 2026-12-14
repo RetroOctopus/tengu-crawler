@@ -146,8 +146,9 @@ continue later. It saves your buttons, the top 5 scores and your adventure:
 
 Beat the game and you can keep going: **New Game+** sends you back to the first
 floor with your score, relics, emblems, items and lives, and one more relic
-slot. The bosses swap floors, they have more health, and every blow you take
-lands one heart harder than before. Each loop adds another heart. Or end the
+slot. The bosses swap floors, they have more health and fight faster, ordinary
+enemies have more health and move faster too, and every blow you take lands
+one heart harder than before. Each loop adds another heart. Or end the
 adventure and put your score on the board.
 
 ## Achievements
