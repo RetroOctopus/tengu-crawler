@@ -3,7 +3,7 @@
 A side-view dungeon crawl for the TenguCon 3.0 badge (ESP32-S3). You wake
 somewhere deep underground, a tengu in samurai armour with a sword.
 Nine floors of coloured doors lie below you, a boss at the bottom of each,
-and The Dark Mage waiting at the very end.
+and The Lich waiting at the very end.
 
 ## Two ways to play it on the badge
 
@@ -17,10 +17,10 @@ inside the badge. Get it, with the flashing steps (backup first), here:
 [github.com/RetroOctopus/tengu-badge-games](https://github.com/RetroOctopus/tengu-badge-games)
 
 **In your browser:** [tengucrawler.retrooctopus.com](https://tengucrawler.retrooctopus.com/), no badge needed.
-The browser version also has boss music: a song for the Knight and Goblin Champions,
-one each for the Giant Spider, the Lich and the Dark Mage. It loops for as long as
-the fight lasts, and the MUSIC button under the screen turns it off. The badge has
-no music.
+The browser version also has music and sound effects: a dungeon theme (and one
+of its own on the dragon's floor) and a song for every boss, looping for as long
+as the fight lasts. The MUSIC and SFX buttons under the screen turn them off.
+The badge has no sound.
 
 ## Getting started
 
@@ -46,8 +46,8 @@ the first floor a skull, then a spider, then a red-eyed skull. When a wrong
 door sends you back, it tells you where you are.
 
 Find the last right door and a boss waits behind it. Beat it, and the stairs
-lead down. On the eighth floor, the final door holds a gauntlet of fifty foes
-before The Lich himself, and below him waits the last floor.
+lead down. On the last floor, the final door holds a gauntlet of fifty foes
+before The Lich himself.
 
 ## You're not alone down here
 
@@ -109,27 +109,30 @@ and the wheel spins again.
   crow wings that carry her out of reach or up into a falling slam, birds
   from her stitched belly, poison smoke from her beak, and from high above,
   beams and blood daggers rain down.
-- **The Four-Headed Dragon:** poison, fire, magic and lightning, one head for
-  each. Breaths, claws, bites and a wing-hop on the ground; from the air, four
-  beams at once.
-- **The Lich:** fireballs, green circles that burst under your feet, the dead
-  raised to fight for him, and a staff slam whose aftershocks follow. When
-  he's hurt, he climbs to the ceiling and sends his servants down.
-- **The Dark Mage:** the last of them. Three kinds of bullet, spots that bind
-  you, a beam that hunts you from above, and he doesn't always come back as
-  one.
+- **Azhurak, the Four-Headed Dragon:** poison, fire, magic and lightning, one
+  head for each. Breaths, a sweeping claw and bites when you get too close,
+  and from the sky, a lightning storm.
+- **The Dark Mage:** three kinds of bullet, spots that bind you, a beam that
+  hunts you from above, and he doesn't always come back as one. Nor does he
+  always stay down.
+- **The Lich:** the last of them. Fireballs, green circles that burst under
+  your feet, the dead raised to fight for him, and a staff slam whose
+  aftershocks follow. When he's hurt, he climbs to the ceiling and sends his
+  servants down.
 
 Every boss you beat heals you to full.
 
 ## Hearts and lives
 
-You start with 3 hearts. Every boss you beat adds half a heart to your bar, up
-to 5, and one relic adds a whole heart more. Potions heal; if your bag is
-already full of them, touching another gives half a heart instead.
+You start with 4 hearts. Every boss you beat adds half a heart to your bar, up
+to 8, and one relic adds a whole heart more. A potion heals 3 hearts at the
+start, growing to 5 as your bar grows; if your bag is already full of them,
+touching another gives half a heart instead.
 
 You start with a spare life and earn another from every second boss. Lose a
-life and you go back to the start of the floor; lose the last one and the
-dungeon keeps you. The game saves as each floor begins, so you can stop and
+life and you go back to the start of the floor, or to Luna's room by the boss
+door if you'd already cleared it; lose the last one and the dungeon keeps you.
+The game saves as each floor begins and in Luna's room, so you can stop and
 continue later. It saves your buttons, the top 5 scores and your adventure:
 
 - **SD card version:** in `TKNIGHT.SAV` on the SD card (the name it had when the
@@ -150,7 +153,7 @@ adventure and put your score on the board.
 ## Achievements
 
 Six to earn, kept on the badge for good (see ACHIEVEMENTS on the title screen):
-beat the Dark Mage, Luna's ending, the true ending, find all 14 items (over any
+beat the Lich, Luna's ending, the true ending, find all 14 items (over any
 number of runs), win without using an item, and win without losing a life.
 
 ## Related
