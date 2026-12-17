@@ -1,174 +1,147 @@
-# TENGU CRAWLER
+# Tengu Crawler
 
-A side-view dungeon crawl for the TenguCon 3.0 badge (ESP32-S3). You wake
-somewhere deep underground, a tengu in samurai armour with a sword.
-Nine floors of coloured doors lie below you, a boss at the bottom of each,
-and The Lich waiting at the very end.
+A dungeon action game I made for the TenguCon 3.0 badge (ESP32-S3). You're a
+tengu in samurai armour who wakes up deep underground with nothing but a sword.
+Below you are nine floors of coloured doors, a boss at the bottom of each one,
+and the Lich waiting at the very end.
 
-## Two ways to play it on the badge
+You can play it in your browser at
+**[tengucrawler.retrooctopus.com](https://tengucrawler.retrooctopus.com/)**
+with a keyboard or a controller. The browser version has my music and sound
+effects too, and every boss has its own song. The badge doesn't have a
+speaker, so it's silent there.
 
-**From the SD card:** copy `tengu_crawler.elf` to the root of the SD card, then
-on the badge go to Files -> `tengu_crawler.elf` -> A. That's it. It saves to the
-SD card.
+## Putting it on your badge
 
-**On the badge's main menu:** Tengu Crawler and Tengu Invaders are built into
-the Tengu Badge Games firmware, under **Games**. No SD card needed, and it saves
-inside the badge. Get it, with the flashing steps (backup first), here:
-[github.com/RetroOctopus/tengu-badge-games](https://github.com/RetroOctopus/tengu-badge-games)
+The easy way: copy `tengu_crawler.elf` to the root of the SD card, then go to
+Files, pick `tengu_crawler.elf` and press A. It saves to the SD card as
+`TKNIGHT.SAV` (the game used to be called Tengu Knight). Saving needs the
+official firmware, build 69d9791. On other firmware it still runs, it just
+won't save.
 
-**In your browser:** [tengucrawler.retrooctopus.com](https://tengucrawler.retrooctopus.com/), no badge needed.
-The browser version also has music and sound effects: a dungeon theme (and one
-of its own on the dragon's floor) and a song for every boss, looping for as long
-as the fight lasts. The MUSIC and SFX buttons under the screen turn them off.
-The badge has no sound.
+If you'd rather have it on the main menu, it's built into my
+[Tengu Badge Games](https://github.com/RetroOctopus/tengu-badge-games) firmware
+along with Tengu Invaders. That version saves inside the badge, separately from
+the SD card save, so it starts fresh. Back up your badge before flashing; the
+steps are in that repo.
 
-## Getting started
+## How it plays
 
-The first time, the game asks you to pick your buttons (it remembers them).
-From there it's walk, jump, swing, block with the sword, smash with its hilt,
-and use whatever you find. Smash a foe with the hilt a few times in a row and
-it's stunned.
+The first time you start, it asks you to pick your buttons and remembers them.
+After that it's walk, jump, swing, stand still to block, and smash with the
+hilt. A few hilt smashes in a row will stun most enemies. A new game starts in
+the cell where you woke up, and a few notes on the way out show you the basics.
 
-A new adventure begins in the cell where you woke. On the way out, small
-notes show you how to jump, block, break free of a web and go through a door.
+Every floor is a chain of rooms, each with four doors: red, green, yellow and
+blue. Clear the room and the doors open, but only one of them leads on. Pick
+right and the next room's candles are lit. Pick wrong and you're in the dark,
+and the only way out is back. The dark rooms drop hints about which door you
+should've taken, and some wrong doors are worth the detour. The head hanging
+over the middle pillar tells you where you are on the floor.
 
-## The dungeon
+At the end of the right path there's a boss. Beat it and you heal to full and
+head downstairs. The last floor has a gauntlet of fifty enemies before the
+Lich himself.
 
-Each floor is a string of rooms behind four doors: red, green, yellow and
-blue. Clear a room and its doors open. Only one order of doors leads down.
-Take the right one and the next room's candles are lit; take a wrong one and
-you're in the dark, with no way out but back. Pay attention in the dark rooms:
-the dungeon has its own ways of hinting which door you should have taken. And
-not every wrong door is a waste of time.
+Something else down there can talk, too. Keep an eye on the wrong rooms, the
+ceilings and the doors. What you choose might lead somewhere the Lich never
+mentions, and it remembers for the rest of that run, even if you die.
 
-A head hangs over the middle pillar of every room along a floor's path: on
-the first floor a skull, then a spider, then a red-eyed skull. When a wrong
-door sends you back, it tells you where you are.
+### Luna
 
-Find the last right door and a boss waits behind it. Beat it, and the stairs
-lead down. On the last floor, the final door holds a gauntlet of fifty foes
-before The Lich himself.
+Before every boss, Luna sets up shop. She trades your points for potions,
+knives, fire flasks, crosses and health, with fresh stock each time, and she
+has a few things nobody else sells, like the amulet on the first floor and a
+third relic slot if you save up. Be nice to her. She might have one more thing
+for you at the end.
 
-## You're not alone down here
+### Relics, emblems and fate
 
-Something else in the dungeon can talk. Watch the wrong rooms, the ceilings
-and the doors. What you choose may lead somewhere the Lich never mentions.
-Whatever it tells you is remembered for the rest of that adventure, even if
-you fall.
+Most bosses drop a relic. You can wear two (three with Luna's slot) and swap
+them under EQUIPMENT in the pause menu whenever the room's clear. Hover over
+one to see what it does.
 
-## Luna
+Emblems are smaller charms. There are twelve kinds and four slots for them:
+longer reach, faster swings, faster feet, a bigger bag, thorns, crits, a guard
+that sometimes eats a hit for you, and so on. Some of them stack. You get them
+from the Knight Champion, from beating a floor that fate made harder, and now
+and then from the other bosses.
 
-Before each boss, a girl named Luna waits to trade. She takes your points for
-potions, knives, fire flasks, crosses and health, with a fresh stock each
-time. She also has a few things you won't find anywhere else: an amulet on the
-first floor, and a third relic slot for those who save up. Be kind to her, and
-she may have one more thing to offer at the end.
+At the start of each floor, fate spins a wheel between three perks. Some help
+(a longer sword, knives that pierce, health back every few hits) and some make
+the floor harder (enemies hit harder, no items, no potions). It lasts until
+that floor's boss is dead, and the hard ones pay out emblems when it is. You
+get one reroll per game.
 
-## Relics and emblems
+### Bosses
 
-Most bosses leave a relic behind. You wear relics in two slots (Luna sells a
-third), and you can swap them in the pause menu's **EQUIPMENT** whenever the
-room is clear. Hover over one to read what it does.
+- **Knight Champion:** a giant black knight with a crimson halberd. Fast
+  combos, thrown daggers, and a charge you can't block. Go for the helmet.
+- **Demon of Flesh:** a melting worm with a three-way mouth. It lunges, leaps,
+  pounds out fire and breathes flame that follows you, and when it's hurt,
+  smaller copies split off and join in.
+- **Goblin Champion:** fought in an arena full of goblins who won't stay in
+  their seats. Rolls, X-slashes, a sliding thrust, and he learns your tricks.
+- **The Wizard:** soul bullets, a beam you'll want two jumps for, and a hex
+  that pins you to the floor. He really doesn't like things being thrown at
+  him.
+- **Giant Spider:** poison that pools on the floor, webs aimed where you're
+  going, and a shadow on the ceiling right before it drops on you.
+- **Blood Raven:** a crow-tengu with a bird skull for a face and a naginata.
+  She guards, flies out of reach, slams down from above, spits poison smoke
+  and rains blood daggers.
+- **Azhurak:** a four-headed dragon (poison, fire, magic and lightning). Breath
+  attacks, claws and bites up close, and a lightning storm from the sky.
+- **The Dark Mage:** bullets, binding spots and a beam that hunts you from
+  above. He doesn't always come back as one, and he doesn't always stay down.
+- **The Lich:** fireballs, green circles that burst under your feet, the dead
+  raised to fight for him, and a staff slam with aftershocks. Hurt him enough
+  and he goes up to the ceiling and sends his servants down.
 
-Emblems are smaller charms, twelve kinds, worn in four emblem slots of their
-own: a longer reach, faster swings, quicker feet, a bigger item bag, thorns,
-critical hits, a guard that sometimes takes the blow for you, and more. Some
-stack. You earn them by beating the Knight Champion, by beating a floor that
-fate made harder, and now and then from the other bosses.
+### Hearts, lives and saving
 
-## Floor perks
+You start with 4 hearts and get half a heart for every boss, up to 8, and one
+relic gives you another whole heart. Potions heal 3 hearts early on and up to 5
+later. If your bag's already full of them, picking up another gives you half a
+heart instead.
 
-As each floor begins, fate shows you three perks and spins a roulette between
-them. Some help (a longer sword, faster swings, knives that pierce, health
-from every few hits) and some make the floor harder (enemies that hit harder,
-drops that burst into fire, no items at all, no potions). Whatever it lands on
-lasts until that floor's boss falls, and the hard ones pay you in emblems when
-it does. Once per game you can turn down what it lands on: three new perks,
-and the wheel spins again.
+You start with a spare life and get another every second boss. Die and you go
+back to the start of the floor, or to Luna's room if you'd already cleared it.
+Run out of lives and that's it. The game saves at the start of each floor and
+in Luna's room, so you can quit and pick it up later. It also keeps your
+buttons and the top 5 scores.
 
-## Bosses
+### NG+
 
-- **The Knight Champion:** a giant black knight with a crimson halberd. Fast
-  combos, thrown daggers, and a charge that ends in a blow no guard can stop.
-  He has a weak spot on his helmet.
-- **The Demon of Flesh:** a melting worm with a three-way mouth and two
-  pincers. It rears back before it strikes, rushes along the floor, leaps and
-  pounds out fire, and breathes a stream of flame that follows you. As he
-  weakens, smaller copies of him split off his body to fight beside him.
-- **The Goblin Champion:** a goblin as big as you, with a greatsword longer
-  than yours, fought in an arena packed with goblins who won't stay in their
-  seats. Rolls, X-slashes and a sliding thrust, and he learns your tricks.
-- **The Wizard:** a black robe and a long staff. Soul bullets, a beam you'll
-  want two jumps for, a hex that binds you to the floor, and he doesn't care
-  for things thrown at him.
-- **The Giant Spider:** a leg-charge jab, poison that pools on the floor, webs
-  aimed where you're going, and a shadow that follows you from the dark above
-  before it drops.
-- **The Blood Raven:** a crow-tengu warrior with a bird's skull for a face
-  and a naginata. Thrusts and slicing combos, a guard that turns your blade,
-  crow wings that carry her out of reach or up into a falling slam, birds
-  from her stitched belly, poison smoke from her beak, and from high above,
-  beams and blood daggers rain down.
-- **Azhurak, the Four-Headed Dragon:** poison, fire, magic and lightning, one
-  head for each. Breaths, a sweeping claw and bites when you get too close,
-  and from the sky, a lightning storm.
-- **The Dark Mage:** three kinds of bullet, spots that bind you, a beam that
-  hunts you from above, and he doesn't always come back as one. Nor does he
-  always stay down.
-- **The Lich:** the last of them. Fireballs, green circles that burst under
-  your feet, the dead raised to fight for him, and a staff slam whose
-  aftershocks follow. When he's hurt, he climbs to the ceiling and sends his
-  servants down.
+Beat the game and you can go again with everything you've got, plus one more
+relic slot. The bosses swap floors and get tougher and faster, normal enemies
+get more health and speed with up to six on screen at once, and every hit you
+take does an extra heart per loop. In NG+ fate only deals challenges: slow
+swing, random relics, two sealed slots, no guard, short blade, swarm, and the
+old ones like no potions. Once you've got every emblem, emblem drops turn into
+a blue protection heart, a lucky potion or an auxiliary potion instead.
 
-Every boss you beat heals you to full.
+You can also set a quick item in the pause menu, then hold DOWN in a fight to
+jump straight to it.
 
-## Hearts and lives
+### Achievements
 
-You start with 4 hearts. Every boss you beat adds half a heart to your bar, up
-to 8, and one relic adds a whole heart more. A potion heals 3 hearts at the
-start, growing to 5 as your bar grows; if your bag is already full of them,
-touching another gives half a heart instead.
+Six of them, saved on the badge for good: beat the Lich, get Luna's ending, get
+the true ending, find all 14 items (over as many runs as you like), win without
+using an item, and win without losing a life.
 
-You start with a spare life and earn another from every second boss. Lose a
-life and you go back to the start of the floor, or to Luna's room by the boss
-door if you'd already cleared it; lose the last one and the dungeon keeps you.
-The game saves as each floor begins and in Luna's room, so you can stop and
-continue later. It saves your buttons, the top 5 scores and your adventure:
-
-- **SD card version:** in `TKNIGHT.SAV` on the SD card (the name it had when the
-  game was Tengu Knight). It runs on the official firmware build 69d9791; on other
-  firmware it still runs but doesn't save.
-- **Main-menu version (Tengu Badge Games):** inside the badge, where Files never shows it, so it
-  survives a reboot or a new SD card. It's a separate save from `TKNIGHT.SAV`,
-  so it starts fresh.
-
-## After the ending: NG+
-
-Beat the game and you can keep going: **New Game+** sends you back to the first
-floor with your score, relics, emblems, items and lives, and one more relic
-slot. The bosses swap floors, they have more health and fight faster, ordinary
-enemies have more health and move faster too, and every blow you take lands
-one heart harder than before. Each loop adds another heart. Or end the
-adventure and put your score on the board.
-
-## Achievements
-
-Six to earn, kept on the badge for good (see ACHIEVEMENTS on the title screen):
-beat the Lich, Luna's ending, the true ending, find all 14 items (over any
-number of runs), win without using an item, and win without losing a life.
-
-## Related
+## Also by me
 
 - [Tengu Badge Games](https://github.com/RetroOctopus/tengu-badge-games): the
   badge firmware with this game and Tengu Invaders on a Games menu.
-- [Tengu Invaders](https://github.com/RetroOctopus/tengu-invaders), a
-  Space-Invaders-style game for the same badge.
+- [Tengu Invaders](https://github.com/RetroOctopus/tengu-invaders): a Space
+  Invaders-style game for the same badge.
 
 ## Credits and license
 
-Game, code, pixel art and music by RetroOctopus ("Will"):
-[RetroOctopus.com](https://retrooctopus.com), [github.com/RetroOctopus](https://github.com/RetroOctopus).
-The game is MIT licensed. Original code and pixel art; no assets from other games.
+Made by RetroOctopus ("Will"): [RetroOctopus.com](https://retrooctopus.com),
+[github.com/RetroOctopus](https://github.com/RetroOctopus). MIT licensed. All
+original, nothing taken from other games.
 
 Made for the TenguCon 3.0 badge and its official firmware
 ([github.com/Maka8295/Badge2026](https://github.com/Maka8295/Badge2026)):
