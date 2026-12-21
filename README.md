@@ -35,9 +35,11 @@ the cell where you woke up, and a few notes on the way out show you the basics.
 Every floor is a chain of rooms, each with four doors: red, green, yellow and
 blue. Clear the room and the doors open, but only one of them leads on. Pick
 right and the next room's candles are lit. Pick wrong and you're in the dark,
-and the only way out is back. The dark rooms drop hints about which door you
-should've taken, and some wrong doors are worth the detour. The head hanging
-over the middle pillar tells you where you are on the floor.
+and the only way out is back to the floor's first room. The dark rooms drop
+hints about which door you should've taken, and some wrong doors are worth the
+detour. The DOORS row at the top of the screen keeps the right doors you've
+found on the floor, so a wrong turn doesn't make you forget them. The head
+hanging over the middle pillar tells you where you are on the floor.
 
 At the end of the right path there's a boss. Beat it and you heal to full and
 head downstairs. The last floor has a gauntlet of fifty enemies before the
