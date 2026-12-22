@@ -28,6 +28,14 @@ steps are in that repo.
 ## How it plays
 
 The first time you start, it asks you to pick your buttons and remembers them.
+You press each choice twice, so a stray press can't set it. In the browser a
+controller works straight away: D-pad or stick to move, A and B going by their
+labels, X or Y to jump, L or R to switch items, and minus or plus for the menu.
+The keyboard and the controller are set up separately under BUTTONS.
+
+LANGUAGE on the main menu switches the whole game between English and Japanese
+(日本語).
+
 After that it's walk, jump, swing, stand still to block, and smash with the
 hilt. A few hilt smashes in a row will stun most enemies. A new game starts in
 the cell where you woke up, and a few notes on the way out show you the basics.
@@ -143,7 +151,8 @@ using an item, and win without losing a life.
 
 Made by RetroOctopus ("Will"): [RetroOctopus.com](https://retrooctopus.com),
 [github.com/RetroOctopus](https://github.com/RetroOctopus). MIT licensed. All
-original, nothing taken from other games.
+original, nothing taken from other games. The Japanese text uses the
+PixelMplus12 font by the M+ FONTS PROJECT (M+ FONT LICENSE).
 
 Made for the TenguCon 3.0 badge and its official firmware
 ([github.com/Maka8295/Badge2026](https://github.com/Maka8295/Badge2026)):
