@@ -67,9 +67,9 @@ for you at the end.
 
 ### Relics, emblems and fate
 
-Most bosses drop a relic. You can wear two (three with Luna's slot) and swap
-them under EQUIPMENT in the pause menu whenever the room's clear. Hover over
-one to see what it does.
+Most bosses drop a relic. Nothing goes on by itself: put relics and emblems
+on under EQUIPMENT in the pause menu whenever the room's clear. You can wear
+two relics (three with Luna's slot). Hover over one to see what it does.
 
 Emblems are smaller charms. There are twelve kinds and four slots for them:
 longer reach, faster swings, faster feet, a bigger bag, thorns, crits, a guard
@@ -91,12 +91,15 @@ get one reroll per game.
   pounds out fire and breathes flame that follows you, and when it's hurt,
   smaller copies split off and join in.
 - **Goblin Champion:** fought in an arena full of goblins who won't stay in
-  their seats. Rolls, X-slashes, a sliding thrust, and he learns your tricks.
+  their seats. Rolls, X-slashes, a sliding thrust, a lunge from the walls, and
+  he learns your tricks. Hurt him badly and he'll kneel for a rage potion.
 - **The Wizard:** soul bullets, a beam you'll want two jumps for, and a hex
   that pins you to the floor. He really doesn't like things being thrown at
-  him.
+  him, and halfway through he hides in an orb that turns your blows back on
+  you.
 - **Giant Spider:** poison that pools on the floor, webs aimed where you're
-  going, and a shadow on the ceiling right before it drops on you.
+  going, and a shadow on the ceiling right before it drops on you. Its brood
+  comes down with it, some of them a lot bigger than the rest.
 - **Blood Raven:** a crow-tengu with a bird skull for a face and a naginata.
   She guards, flies out of reach, slams down from above, spits poison smoke
   and rains blood daggers.
